@@ -1,0 +1,212 @@
+/* General Styles */
+body {
+    background: #c1c5d6;
+    font-family: 'Source Sans Pro', sans-serif;
+    color: #1b1b1b; /* Warna teks hitam untuk kontras */
+}
+
+/* ====== LOGIN PAGE ====== */
+.login{
+    background: #f2f3f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.login-area {
+    background: #fff;
+    padding: 55px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    width: 150%;
+    max-width: 500px;
+    margin: auto;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.btn-primary-login{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background:#1f4369;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary-login:hover {
+    background:#11253a;
+    transform: scale(1.00);
+}
+
+/* Style untuk form login */
+.login-area h3 {
+    margin-bottom: 15px;
+    color: #1f4369;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 12px;
+    width: 100%;
+    text-align: left;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #1b4965; /* Warna biru tua */
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #1f4369;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.btn-primary-login {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background: #1f4369;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary-login:hover {
+    background: #11253a;
+    transform: scale(1.03);
+}
+
+
+
+
+/* ====== NAVBAR & SIDEBAR ====== */
+.main-header {
+    background: #ffffff;
+    border-bottom: 3px solid #1b4965; /* Biru tua */
+}
+
+.main-header .navbar-nav .nav-link {
+    color: #1b4965;
+    font-weight: bold;
+}
+
+.main-header .nav-link:hover {
+    border-radius: 5px;
+}
+
+.brand-link {
+    color: #1b4965 !important;
+    font-weight: bold;
+}
+
+
+/* Sidebar */
+.main-sidebar {
+    background-color: #1b4965; /* Biru tua */
+}
+.nav-sidebar .nav-link {
+    color: #ffffff !important;
+}
+.nav-sidebar .nav-icon {
+    color: #ffffff !important;
+}
+.nav-sidebar .nav-link:hover, .nav-sidebar .nav-link.active {
+    background-color: #ffffff !important;
+    color: #1b4965 !important;
+}
+.nav-sidebar .nav-link:hover .nav-icon, .nav-sidebar .nav-link.active .nav-icon {
+    color: #1b4965 !important;
+}
+
+
+
+/* ====== HOVER & ACTIVE EFFECT ====== */
+.nav-item .nav-link[aria-expanded="true"] {
+    background: #ffffff !important;
+    color: #1b4965 !important;
+    border-radius: 5px;
+}
+
+/* Right Navbar */
+.navbar-light .navbar-nav .nav-link {
+    color: #1b4965 !important;
+}
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #153b5b !important;
+}
+.dropdown-item {
+    color: #153b5b !important;  
+}
+.dropdown-item:hover {
+    background:#11253a!important;
+    color: #ffffff !important;
+}
+
+/* ====== SMALL-BOX ====== */
+.small-box {
+    background: #fff; /* Warna latar belakang putih */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 255, 0.2); /* Shadow kebiru-biruan */
+    padding: 20px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.small-box:hover {
+    transform: translateY(-5px);
+}
+
+.small-box .small-box-footer {
+    background: #1b4965; /* Warna biru */
+    color: #fff !important; /* Warna teks putih */
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    display: block;
+    border-radius: 0 0 10px 10px;
+    transition: background 0.3s ease-in-out;
+}
+
+.small-box .small-box-footer:hover {
+    background: #11253a; /* Biru lebih gelap saat hover */
+}
+
+
+
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 480px) {
+    .welcome-page
+    {
+        padding: 40px;
+        border-radius: 20px;
+    }  
+
+    .login-area {
+        padding: 35px;
+        border-radius: 12px;
+    }
+
+    .input-group input {
+        padding: 10px;
+    }
+
+    .btn-primary-login {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
